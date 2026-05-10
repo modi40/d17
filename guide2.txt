@@ -1,0 +1,16 @@
+Compile:
+gcc program.c
+
+Run:
+./a.out
+
+Example:
+Enter number of items: 4
+Enter weights:
+2 3 4 5
+Enter profits:
+3 4 5 6
+Enter knapsack capacity: 5
+
+Output:
+Maximum Profit: 7
